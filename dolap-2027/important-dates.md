@@ -14,7 +14,7 @@ hero_height: is-medium
 
 Deadlines are at 11:59pm PST.
 
-- Paper submission: ~~December 7th, 2026~~ **December 14th, 2026 (no further extensions will be granted)**
+- Paper submission: ~~December 7th, 2026~~ **December 13th, 2026 (no further extensions will be granted)**
 - Authors notification: February 2nd, 2027
 - Camera-ready: February 19th, 2027
 - Workshop date: April 6th, 2027
